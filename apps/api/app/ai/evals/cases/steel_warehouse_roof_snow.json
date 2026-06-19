@@ -1,0 +1,30 @@
+{
+  "name": "steel_warehouse_roof_snow",
+  "description": "Create a 1-story steel warehouse, 60 m by 40 m, 10 m bay spacing, 8 m clear height. Include snow load and wind load for analysis.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "building_type": "warehouse",
+      "structural_system": "steel frame",
+      "material_system": "steel",
+      "story_count": 1,
+      "typical_story_height": 8.0
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "steel frame",
+      "story_count": 1,
+      "x_bay_count": 6,
+      "y_bay_count": 4,
+      "slab_system_type": "composite deck",
+      "support_count": 1
+    },
+    "model_contains": {
+      "load_pattern_names": ["DEAD", "WIND", "SNOW"]
+    },
+    "missing_information_contains": [
+      "Design code",
+      "Gravity load"
+    ]
+  }
+}

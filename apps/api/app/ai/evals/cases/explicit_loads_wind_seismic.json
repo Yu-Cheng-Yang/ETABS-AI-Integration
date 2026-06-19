@@ -1,0 +1,31 @@
+{
+  "name": "explicit_loads_wind_seismic",
+  "description": "Create a 5-story concrete office building in Toronto using NBCC, 40 m by 25 m, 5 m grid, 3.8 m story height. Use dead load 6 kPa, live load 3 kPa, include wind and seismic analysis, and check drift.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "building_type": "office",
+      "structural_system": "concrete moment frame",
+      "material_system": "concrete",
+      "lateral_system": "concrete moment frame",
+      "location": "Toronto",
+      "design_code": "NBCC",
+      "story_count": 5,
+      "typical_story_height": 3.8
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "concrete moment frame",
+      "story_count": 5,
+      "x_bay_count": 8,
+      "y_bay_count": 5,
+      "slab_system_type": "concrete slab",
+      "support_count": 1,
+      "design_code": "NBCC"
+    },
+    "model_contains": {
+      "load_pattern_names": ["DEAD", "LIVE", "WIND", "SEISMIC"]
+    },
+    "missing_information_contains": []
+  }
+}

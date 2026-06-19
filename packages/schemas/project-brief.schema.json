@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/project-brief.schema.json",
+  "title": "ProjectBrief",
+  "type": "object",
+  "required": ["brief_id", "project_id", "description", "units"],
+  "properties": {
+    "brief_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "units": {
+      "type": "string"
+    },
+    "location": {
+      "type": ["string", "null"]
+    },
+    "design_code": {
+      "type": ["string", "null"]
+    },
+    "building_type": {
+      "type": ["string", "null"]
+    },
+    "plan_dimensions": {
+      "type": "object"
+    },
+    "story_count": {
+      "type": ["integer", "null"]
+    },
+    "typical_story_height": {
+      "type": ["number", "null"]
+    },
+    "grid_spacing": {
+      "type": "object"
+    },
+    "material_system": {
+      "type": ["string", "null"]
+    },
+    "structural_system": {
+      "type": ["string", "null"]
+    },
+    "lateral_system": {
+      "type": ["string", "null"]
+    },
+    "load_information": {
+      "type": "object"
+    },
+    "analysis_intent": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "clarification_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

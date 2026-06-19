@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/draft-structural-model.schema.json",
+  "title": "DraftStructuralModel",
+  "type": "object",
+  "required": ["draft_id", "project_id", "model"],
+  "properties": {
+    "draft_id": {
+      "type": "string",
+      "description": "Unique ID for this parser-generated draft."
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "brief_id": {
+      "type": ["string", "null"]
+    },
+    "model": {
+      "$ref": "structural-model.schema.json"
+    },
+    "confidence_by_category": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "ambiguities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_prompt": {
+      "type": ["string", "null"]
+    },
+    "retrieval_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

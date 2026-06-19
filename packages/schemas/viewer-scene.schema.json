@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/viewer-scene.schema.json",
+  "title": "ViewerScene",
+  "type": "object",
+  "required": ["viewer_scene_id", "project_id", "model_version_id", "units"],
+  "properties": {
+    "viewer_scene_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "model_version_id": {
+      "type": "string"
+    },
+    "units": {
+      "type": "string"
+    },
+    "nodes": {
+      "type": "array"
+    },
+    "members": {
+      "type": "array"
+    },
+    "stories": {
+      "type": "array"
+    },
+    "result_color_maps": {
+      "type": "object"
+    },
+    "element_metadata": {
+      "type": "object"
+    }
+  }
+}

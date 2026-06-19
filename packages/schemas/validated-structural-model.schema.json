@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/validated-structural-model.schema.json",
+  "title": "ValidatedStructuralModel",
+  "type": "object",
+  "required": [
+    "validated_model_id",
+    "project_id",
+    "model_version_id",
+    "model",
+    "status",
+    "valid"
+  ],
+  "properties": {
+    "validated_model_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "model_version_id": {
+      "type": "string"
+    },
+    "source_draft_id": {
+      "type": ["string", "null"]
+    },
+    "model": {
+      "$ref": "structural-model.schema.json"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "valid",
+        "valid_with_warnings",
+        "invalid",
+        "requires_engineer_approval"
+      ]
+    },
+    "valid": {
+      "type": "boolean"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ValidationIssue"
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ValidationIssue"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ValidationIssue"
+      }
+    },
+    "assumptions_approved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions_requiring_approval": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation_summary": {
+      "type": ["string", "null"]
+    },
+    "checked_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "ValidationIssue": {
+      "type": "object",
+      "required": ["code", "severity", "message", "blocking"],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["info", "warning", "error"]
+        },
+        "message": {
+          "type": "string"
+        },
+        "field_path": {
+          "type": ["string", "null"]
+        },
+        "blocking": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

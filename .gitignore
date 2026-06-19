@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# ETABS and generated artifacts
+*.edb
+*.e2k
+*.f2k
+artifacts/
+exports/
+reports/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+tmp/

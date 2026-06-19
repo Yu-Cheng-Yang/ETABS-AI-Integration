@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/structural-model.schema.json",
+  "title": "StructuralModel",
+  "type": "object",
+  "required": ["units", "stories", "grid", "materials", "frame_sections"],
+  "properties": {
+    "units": {
+      "type": "string",
+      "default": "kN-m"
+    },
+    "structural_system": {
+      "type": "string"
+    },
+    "stories": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "grid": {
+      "type": "object"
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "frame_sections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "load_patterns": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "load_cases": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "load_combinations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "slab_system": {
+      "type": "object"
+    },
+    "supports": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "design_criteria": {
+      "type": "object"
+    },
+    "modeling_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

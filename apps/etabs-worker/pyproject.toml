@@ -1,0 +1,13 @@
+[project]
+name = "etabs-ai-worker"
+version = "0.1.0"
+description = "ETABS API automation worker for ETABS AI"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.8.0",
+]
+
+[project.optional-dependencies]
+windows = [
+    "pywin32>=306",
+]

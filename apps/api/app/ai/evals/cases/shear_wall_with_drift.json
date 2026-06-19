@@ -1,0 +1,30 @@
+{
+  "name": "shear_wall_with_drift",
+  "description": "Generate a 10-story reinforced concrete shear wall residential tower using CSA, 36 m by 24 m, 6 m grid, 3.1 m typical floor height. Include seismic analysis and drift check.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "building_type": "residential",
+      "structural_system": "shear wall",
+      "material_system": "concrete",
+      "lateral_system": "shear wall",
+      "design_code": "CSA",
+      "story_count": 10,
+      "typical_story_height": 3.1
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "shear wall",
+      "story_count": 10,
+      "x_bay_count": 6,
+      "y_bay_count": 4,
+      "design_code": "CSA"
+    },
+    "model_contains": {
+      "load_pattern_names": ["DEAD", "SEISMIC"]
+    },
+    "missing_information_contains": [
+      "Gravity load"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/result-summary.schema.json",
+  "title": "ResultSummary",
+  "type": "object",
+  "required": ["result_summary_id", "project_id", "analysis_run_id", "summary"],
+  "properties": {
+    "result_summary_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "analysis_run_id": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "key_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommended_next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "chart_data": {
+      "type": "object"
+    }
+  }
+}

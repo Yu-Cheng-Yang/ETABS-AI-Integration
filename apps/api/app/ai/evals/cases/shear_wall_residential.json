@@ -1,0 +1,22 @@
+{
+  "name": "shear_wall_residential",
+  "description": "Generate a 12-story shear wall residential tower, 36 m by 24 m plan, 6 m grid, 3 m typical floor height.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "structural_system": "shear wall"
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "shear wall",
+      "story_count": 12,
+      "x_bay_count": 6,
+      "y_bay_count": 4
+    },
+    "missing_information_contains": [
+      "Design code",
+      "Gravity load",
+      "Lateral load"
+    ]
+  }
+}

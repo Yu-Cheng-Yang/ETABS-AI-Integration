@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/etabs-ai/etabs-model-plan.schema.json",
+  "title": "EtabsModelPlan",
+  "type": "object",
+  "required": ["plan_id", "project_id", "model_version_id", "units", "operations"],
+  "properties": {
+    "plan_id": {
+      "type": "string",
+      "description": "Unique ID for this executable ETABS plan."
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "model_version_id": {
+      "type": "string"
+    },
+    "units": {
+      "type": "string",
+      "examples": ["kN-m", "N-mm", "lb-ft"]
+    },
+    "target_etabs_version": {
+      "type": ["string", "null"]
+    },
+    "source_model_hash": {
+      "type": ["string", "null"],
+      "description": "Optional hash of the validated source model used to create this plan."
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "required_approvals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/EtabsOperation"
+      }
+    }
+  },
+  "$defs": {
+    "EtabsOperation": {
+      "type": "object",
+      "required": ["id", "operation", "phase", "parameters"],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "initialize_model",
+            "set_units",
+            "define_grid",
+            "define_stories",
+            "define_material",
+            "define_frame_section",
+            "define_shell_section",
+            "create_joint",
+            "create_frame",
+            "create_shell",
+            "assign_restraint",
+            "define_load_pattern",
+            "define_load_case",
+            "assign_joint_load",
+            "assign_frame_load",
+            "assign_shell_load",
+            "define_load_combination",
+            "set_analysis_options",
+            "save_model",
+            "run_analysis",
+            "extract_results"
+          ]
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "setup",
+            "definitions",
+            "geometry",
+            "assignments",
+            "loads",
+            "analysis",
+            "results",
+            "persistence"
+          ]
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "creates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": {
+          "type": ["string", "null"]
+        },
+        "rollback_hint": {
+          "type": ["string", "null"]
+        }
+      }
+    }
+  }
+}

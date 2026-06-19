@@ -1,0 +1,23 @@
+{
+  "name": "concrete_with_design_code",
+  "description": "Create a 4-story reinforced concrete office building in Toronto using NBCC, 32 m by 24 m, 8 m grid, 4 m story height.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "structural_system": "concrete moment frame",
+      "location": "Toronto",
+      "design_code": "NBCC"
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "concrete moment frame",
+      "story_count": 4,
+      "x_bay_count": 4,
+      "y_bay_count": 3
+    },
+    "missing_information_contains": [
+      "Gravity load",
+      "Lateral load"
+    ]
+  }
+}

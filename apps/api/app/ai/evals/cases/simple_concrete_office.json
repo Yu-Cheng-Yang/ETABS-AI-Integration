@@ -1,0 +1,22 @@
+{
+  "name": "simple_concrete_office",
+  "description": "Create a 3-story concrete office building, 30 m by 20 m, 5 m grid, 3.5 m story height.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "structural_system": "concrete moment frame"
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "concrete moment frame",
+      "story_count": 3,
+      "x_bay_count": 6,
+      "y_bay_count": 4
+    },
+    "missing_information_contains": [
+      "Design code",
+      "Gravity load",
+      "Lateral load"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "imperial_steel_frame",
+  "description": "Create a 2-story steel frame office in kip-ft units, 120 ft by 80 ft, 20 ft bay spacing.",
+  "expected": {
+    "brief": {
+      "units": "kip-ft",
+      "structural_system": "steel frame"
+    },
+    "model": {
+      "units": "kip-ft",
+      "structural_system": "steel frame",
+      "story_count": 2
+    },
+    "missing_information_contains": [
+      "Design code",
+      "Gravity load",
+      "Lateral load"
+    ]
+  }
+}

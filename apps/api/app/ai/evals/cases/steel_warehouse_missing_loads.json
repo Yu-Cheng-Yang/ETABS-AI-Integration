@@ -1,0 +1,22 @@
+{
+  "name": "steel_warehouse_missing_loads",
+  "description": "Model a 1-story steel warehouse, 60 m by 40 m, 10 m grid, 8 m clear height.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "structural_system": "steel frame"
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "steel frame",
+      "story_count": 1,
+      "x_bay_count": 6,
+      "y_bay_count": 4
+    },
+    "missing_information_contains": [
+      "Design code",
+      "Gravity load",
+      "Lateral load"
+    ]
+  }
+}

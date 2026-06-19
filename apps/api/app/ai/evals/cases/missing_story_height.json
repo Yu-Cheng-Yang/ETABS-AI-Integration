@@ -1,0 +1,30 @@
+{
+  "name": "missing_story_height",
+  "description": "Create a 6-story concrete residential building, 30 m by 18 m, 6 m grid.",
+  "expected": {
+    "brief": {
+      "units": "kN-m",
+      "building_type": "residential",
+      "structural_system": "concrete moment frame",
+      "material_system": "concrete",
+      "story_count": 6,
+      "typical_story_height": null
+    },
+    "model": {
+      "units": "kN-m",
+      "structural_system": "concrete moment frame",
+      "story_count": 6,
+      "x_bay_count": 5,
+      "y_bay_count": 3,
+      "slab_system_type": "concrete slab"
+    },
+    "model_contains": {
+      "load_pattern_names": ["DEAD"]
+    },
+    "missing_information_contains": [
+      "Design code",
+      "Gravity load",
+      "Lateral load"
+    ]
+  }
+}
